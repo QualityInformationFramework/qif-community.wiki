@@ -1,4 +1,4 @@
-# Welcome to the qif-community wiki!
+## Welcome to the qif-community wiki!
 
 Here you will find lots of information about QIF and the QIF Community. 
 
