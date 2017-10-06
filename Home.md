@@ -10,5 +10,5 @@ If you have any questions, [you can get in touch with us here](http://qifstandar
 
 # QIF Wiki Contents
 
- * [Issues List](https://www.github.com/QualityInformationFramework/qif-community/issues/)
+ * [Issues List](https://github.com/QualityInformationFramework/qif-community/wiki/Issues)
 
