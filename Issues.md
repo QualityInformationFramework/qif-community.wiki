@@ -1,4 +1,4 @@
-# QIF Community Isues List
+# QIF Community Issues List
 
 The "Issues" list is for more than just identifying issues with the stadard. It is also a place where you can connect with other QIF users, ask questions about QIF, and make suggestions for improvements to the standard. 
 
