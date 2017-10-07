@@ -23,4 +23,6 @@ Here are the types of "issues" that can be posted to the issues list:
 </tr>
 </table>
 
+You can also raise issues or questions about the **DMIS** standard here. When you do that, flag the issue as DMIS. 
+
 [Head on over to the issues page and jump into the discussion!](https://github.com/QualityInformationFramework/qif-community/issues)
