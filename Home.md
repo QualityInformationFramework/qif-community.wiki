@@ -12,3 +12,4 @@ If you have any questions, [you can get in touch with us here](http://qifstandar
 
  * [Issues List](https://github.com/QualityInformationFramework/qif-community/wiki/Issues)
 
+---
