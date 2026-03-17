@@ -1,8 +1,12 @@
-# QIF Community Issues List
+# QIF, MBC, and DMIS Community Issues List
 
-The "Issues" list is for more than just identifying issues with the stadard. It is also a place where you can connect with other QIF users, ask questions about QIF, and make suggestions for improvements to the standard. 
+The "Issues" list is for more than just identifying _issues_ with the standard. It is also a place where you can connect with other QIF/MBC/DMIS users, ask questions about the standards, and make suggestions for improvements to the standard. 
 
-Here are the types of "issues" that can be posted to the issues list: 
+When creating a new topic, select which standard your are addressing: 
+
+<img width="355" height="308" alt="image" src="https://github.com/user-attachments/assets/cfcf12b0-bbff-4bd1-874b-4dd57b6438ff" />
+
+Then, select the type of "issue" you are creating. Here are the types of "issues" that can be posted to the issues list: 
 
 <table >
 <tr>
